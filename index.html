@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ToDo App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div id="mainContainer">
+        <div id="insideMain">
+            <div class="upperText">
+                <h1>To-Do Lists</h1>
+            </div>
+            <div class="addTask">
+                <input
+                    type="text"
+                    name="addItem"
+                    id="addItem"
+                    placeholder="Add your task"
+                />
+                <button id="btn-add">ADD</button>
+            </div>
+            <div class="taskCounter">
+                You have <span id="pending-count">0</span> pending task(s)
+            </div>
+            <div class="taskItem"></div>
+        </div>
+    </div>
+    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
